@@ -19,7 +19,9 @@
 - 🤖 Currently building projects in **Prompt Engineering**, **RAG**, and **AI Automation Agents**
 - 🎯 Long-term goal: land an AI/Prompt Engineering role in the **UAE**
 - 💡 Interested in **AI product building** — turning LLMs into real, usable tools (not just research)
-- 📫 Reach me: **your-email@example.com** | [LinkedIn](https://linkedin.com/in/your-linkedin-handle)
+- 📫 Reach me: **santokhenyoodtech@gmail.com** | [LinkedIn](www.linkedin.com/in/santo-khenyood
+
+)
 
 ---
 
