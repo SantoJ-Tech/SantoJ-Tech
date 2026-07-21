@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Santo Khenyood J</h1>
+<h1 align="center">Hi 👋, I'm SANTO KHENYOOD J</h1>
 <h3 align="center">Aspiring AI Engineer | Prompt Engineering & AI Automation | Building AI Products for the Real World</h3>
 
 <p align="center">
